@@ -1,0 +1,504 @@
+<!DOCTYPE html><html class="light" lang="th"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>THEE CARS - ยานยนต์ระดับพรีเมียม</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#343d96",
+                    "on-secondary-container": "#785a1a",
+                    "tertiary": "#191b1d",
+                    "on-tertiary-container": "#969799",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#1c1b1b",
+                    "on-surface": "#1c1b1b",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-container-low": "#f6f3f2",
+                    "outline-variant": "#c6c5d4",
+                    "outline": "#767683",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "tertiary-fixed": "#e2e2e4",
+                    "surface-container-high": "#ebe7e7",
+                    "surface-tint": "#4c56af",
+                    "surface-container": "#f0edec",
+                    "primary": "#1e1b4b",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#bdc2ff",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-fixed": "#261900",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#8690ee",
+                    "tertiary-fixed-dim": "#c6c6c8",
+                    "secondary-container": "#fed488",
+                    "on-primary-fixed": "#000767",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed": "#ffdea5",
+                    "secondary": "#775a19",
+                    "surface-bright": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#2e3032",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9ff",
+                    "surface": "#f8f9ff",
+                    "on-tertiary": "#ffffff",
+                    "primary-container": "#1a237e",
+                    "on-tertiary-fixed-variant": "#454749",
+                    "on-tertiary-fixed": "#1a1c1d",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#454652",
+                    "primary-fixed": "#e0e0ff",
+                    "secondary-fixed-dim": "#e9c176",
+                    "inverse-surface": "#313030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.5rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "stack-lg": "32px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "stack-md": "16px",
+                    "section-gap": "80px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Be Vietnam Pro"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "display-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Be Vietnam Pro"],
+                    "display-lg-mobile": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .vehicle-card-shadow {
+            box-shadow: 0 12px 30px rgba(30, 27, 75, 0.05);
+        }
+        .vehicle-card-shadow:hover {
+            box-shadow: 0 20px 45px rgba(30, 27, 75, 0.1);
+            transform: translateY(-4px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e0e0ff;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<!-- Unified Navigation Bar -->
+<!-- Unified Navigation Bar -->
+<nav class="sticky top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+  <div class="flex justify-between items-center h-20 px-6 md:px-16 max-w-7xl mx-auto">
+    <div class="flex items-center gap-3">
+      <img alt="THEE CARS Logo" class="h-10 w-10 object-contain rounded-lg shadow-sm" src="https://lh3.googleusercontent.com/aida/AP1WRLtsqwtY74kMUFK6qdTZ1ElZkve9L-DGlxXfhh_8obA2xaHXsxm49FNaouNTjAF1My5SphGyVJi4O7bAvbcL0uzdeqiJ1z2hqrkzxKyzq6rPvxINIa8oTO6ou6FwOrfg_NZjkHj5FsZPQl32T6wmZ5ugcLF2nY6GkcYbYW6sCts2wlXGzJeM4SBDO1QTvMrlsB9dat0o7p5INsmiAGr8kJWvtlWW0t2xYCoTE42tIWcCtUvATjvDl8xqFhU">
+      <div class="font-display-lg text-2xl tracking-tighter text-[#000666] font-bold">THEE CARS</div>
+    </div>
+    <!-- Desktop Links -->
+    <div class="hidden lg:flex items-center space-x-6">
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_home" href="index.html">Home</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_catalog" href="catalog.html">Catalog</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_checkout" href="checkout.html">Checkout</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_scheduler" href="confirmation.html">Scheduler (Todo)</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_dashboard" href="dashboard.html">Dashboard</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_profile" href="profile.html">Profile</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_support" href="support.html">Support</a>
+    </div>
+    <div class="flex items-center space-x-4">
+      <!-- Language Switcher Toggle Button -->
+      <button id="lang-toggle-btn" class="text-xs font-semibold bg-[#f6f3f2] border border-[#c6c5d4] text-[#000666] px-3 py-1.5 rounded-full hover:bg-[#ebe7e7] active:scale-95 transition-all">🌐 EN</button>
+      <a href="profile.html" class="material-symbols-outlined text-[#000666] cursor-pointer hover:scale-110 transition-transform" style="font-size: 28px;">account_circle</a>
+    </div>
+  </div>
+</nav>
+<!-- Main Content Layout -->
+<main class="pt-20 min-h-screen max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Filter Sidebar -->
+<aside class="md:col-span-3 pt-section-gap space-y-stack-lg hidden md:block">
+<div class="sticky top-24">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-lg">ตัวกรอง</h2>
+<!-- Category Filter -->
+<div class="space-y-stack-md mb-section-gap">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">ประเภทรถ</h3>
+<div class="flex flex-col gap-stack-sm" id="category-filters">
+<label class="flex items-center gap-stack-md cursor-pointer group">
+<input checked="" class="rounded-sm border-outline-variant text-primary focus:ring-primary category-checkbox" type="checkbox" data-category="sedan">
+<span class="font-body-md text-body-md group-hover:text-primary transition-colors">Sedans</span>
+</label>
+<label class="flex items-center gap-stack-md cursor-pointer group">
+<input checked="" class="rounded-sm border-outline-variant text-primary focus:ring-primary category-checkbox" type="checkbox" data-category="suv">
+<span class="font-body-md text-body-md group-hover:text-primary transition-colors">SUVs</span>
+</label>
+<label class="flex items-center gap-stack-md cursor-pointer group">
+<input checked="" class="rounded-sm border-outline-variant text-primary focus:ring-primary category-checkbox" type="checkbox" data-category="exotic">
+<span class="font-body-md text-body-md group-hover:text-primary transition-colors">Exotic / Sports</span>
+</label>
+<label class="flex items-center gap-stack-md cursor-pointer group">
+<input checked="" class="rounded-sm border-outline-variant text-primary focus:ring-primary category-checkbox" type="checkbox" data-category="electric">
+<span class="font-body-md text-body-md group-hover:text-primary transition-colors">Electric</span>
+</label>
+</div>
+</div>
+<!-- Price Range -->
+<div class="space-y-stack-md mb-section-gap">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">ช่วงราคา (รายวัน)</h3>
+<div class="pt-stack-md">
+<input class="w-full h-1 bg-surface-container-highest appearance-none cursor-pointer accent-primary rounded-full" max="50000" min="5000" type="range" id="price-range">
+<div class="flex justify-between mt-stack-sm font-label-sm text-label-sm text-outline">
+<span>฿5,000</span>
+<span>฿50,000+</span>
+</div>
+</div>
+</div>
+<!-- Brands -->
+<div class="space-y-stack-md">
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">แบรนด์</h3>
+<div class="grid grid-cols-2 gap-stack-sm" id="brand-filters">
+<button class="brand-filter-btn px-4 py-2 text-label-md border border-outline-variant rounded hover:border-primary transition-colors text-center" data-brand="mercedes">Mercedes</button>
+<button class="brand-filter-btn px-4 py-2 text-label-md border border-outline-variant rounded hover:border-primary transition-colors text-center" data-brand="bmw">BMW</button>
+<button class="brand-filter-btn px-4 py-2 text-label-md border border-outline-variant rounded hover:border-primary transition-colors text-center" data-brand="audi">Audi</button>
+<button class="brand-filter-btn px-4 py-2 text-label-md border border-outline-variant rounded hover:border-primary transition-colors text-center" data-brand="porsche">Porsche</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Vehicle Catalog Grid -->
+<div class="md:col-span-9 pt-section-gap pb-section-gap">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-stack-lg gap-stack-md">
+<div>
+<span class="font-label-md text-label-md text-secondary tracking-[0.2em] uppercase">Executive Fleet</span>
+<h1 class="font-display-lg text-display-lg text-primary mt-unit">VEHICLE CATALOG</h1>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant md:max-w-xs md:text-right">
+                    พบกับความสมบูรณ์แบบในการเดินทางผ่านคอลเลกชันรถยนต์ที่คัดสรรมาอย่างประณีตที่สุดในประเทศไทย
+                </p>
+</div>
+<!-- Bento Grid of Vehicles -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Vehicle Card 1 -->
+<div class="bg-white border border-outline-variant/30 rounded-xl overflow-hidden vehicle-card-shadow transition-all duration-300 flex flex-col vehicle-item" data-brand="mercedes" data-category="sedan" data-price="15000">
+<div class="relative group aspect-[16/10] overflow-hidden bg-surface-container-low">
+<img alt="Mercedes Benz S-Class" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLsS5_WipFz4JzRJBhureCNZ34CH6TvmT-T7-J5boMqys8fuH4TmcAUU13ftVDUhVAc7pix1orOuVES5M-Jw2qvNWV6TCj-F2BVm9Nb4VMA5MSMcXTGJXzDAJL8FTbZFaVhJkcMgikVI9Vl8gw2bXO9Crhhsv7vjKOt0OYZqjZVQ-Mf4bsrv57OWfx4ppuiYAdcfNP44F-joqqAEl11Gt-iAtBic7C01PRXGRsotRsocrJ94PR99TLagCPM">
+<div class="absolute top-4 left-4 bg-primary/90 backdrop-blur-md text-on-primary px-3 py-1 rounded-full text-label-sm font-semibold tracking-wider">SEDAN</div>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-stack-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Mercedes Benz S-Class</h3>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 font-label-md">4.9</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg line-clamp-2">ความสง่างามที่มาพร้อมกับนวัตกรรมล้ำสมัย ที่สุดของความสะดวกสบายสำหรับผู้บริหาร</p>
+<div class="flex items-center gap-stack-md mb-stack-lg text-outline">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-label-sm">4 ที่นั่ง</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">luggage</span>
+<span class="text-label-sm">3 กระเป๋า</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-label-sm">Auto</span>
+</div>
+</div>
+<div class="mt-auto pt-stack-lg border-t border-outline-variant/20 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase">เริ่มต้น</span>
+<span class="font-headline-md text-headline-md text-primary">฿15,000<span class="text-label-md font-normal">/วัน</span></span>
+</div>
+<a href="checkout.html" class="bg-primary text-on-primary px-5 py-2.5 rounded-lg text-label-md font-bold hover:opacity-90 transition-all text-center">จองเลย</a>
+</div>
+</div>
+</div>
+<!-- Vehicle Card 2 -->
+<div class="bg-white border border-outline-variant/30 rounded-xl overflow-hidden vehicle-card-shadow transition-all duration-300 flex flex-col vehicle-item" data-brand="audi" data-category="suv" data-price="12500">
+<div class="relative group aspect-[16/10] overflow-hidden bg-surface-container-low">
+<img alt="Audi Q7 Quattro" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLvrtQvsrm5UM9sZGJruvvniFcjDuW3MgiUuNgGt-LGFFtR3erADjYRqcPvtpm3PBd_ACeLs06kFuIYU94iJk3r5qG0r7QKaL4_HcFq4kia1dMMwl2XuH5N7uNc1-N-ZHMA1QNRaRteOi9z1oEVsOYkUBBGEDCv6MSbGbyr1pBCbrbnVgvdhF52_q6Y4qhoTKjEmonbI0Si_jExaaXyFYrqh0SP4lJ_YNnnAE6EEXVfAUAWRh0Ra2KDoIUc">
+<div class="absolute top-4 left-4 bg-primary/90 backdrop-blur-md text-on-primary px-3 py-1 rounded-full text-label-sm font-semibold tracking-wider">SUV</div>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-stack-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Audi Q7 Quattro</h3>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 font-label-md">4.8</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg line-clamp-2">สมรรถนะการขับเคลื่อน 4 ล้อที่เหนือชั้น พร้อมพื้นที่กว้างขวางสำหรับการเดินทางเป็นครอบครัว</p>
+<div class="flex items-center gap-stack-md mb-stack-lg text-outline">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-label-sm">7 ที่นั่ง</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">luggage</span>
+<span class="text-label-sm">5 กระเป๋า</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-label-sm">Auto</span>
+</div>
+</div>
+<div class="mt-auto pt-stack-lg border-t border-outline-variant/20 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase">เริ่มต้น</span>
+<span class="font-headline-md text-headline-md text-primary">฿12,500<span class="text-label-md font-normal">/วัน</span></span>
+</div>
+<a href="checkout.html" class="bg-primary text-on-primary px-5 py-2.5 rounded-lg text-label-md font-bold hover:opacity-90 transition-all text-center">จองเลย</a>
+</div>
+</div>
+</div>
+<!-- Vehicle Card 3 -->
+<div class="bg-white border border-outline-variant/30 rounded-xl overflow-hidden vehicle-card-shadow transition-all duration-300 flex flex-col vehicle-item" data-brand="bmw" data-category="sedan" data-price="14000">
+<div class="relative group aspect-[16/10] overflow-hidden bg-surface-container-low">
+<img alt="BMW 7 Series" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLsZqGbGK3A3WTTpE27AC6MVvCyTnTeeKATWlqx5zZhaRB8zm8L4ZPmlfbH4HMHVq5ouMEWydhJvHxxNhywoTPiFI1enKPPnVz1nlRNucwE7Zs6qVyiuVbIx4ZuBXrJnSb99G7-OQPIeK2_Gp0-IueRTNZH4ulSeSjb6mRu6TEBEbFHn2CUFYdvSnYvXcPL-brwBJz3AVOPLtfI5PIHXzKGL0LBVU6CO6Pj80M5PusEid1Ef57dY31oiOAw">
+<div class="absolute top-4 left-4 bg-primary/90 backdrop-blur-md text-on-primary px-3 py-1 rounded-full text-label-sm font-semibold tracking-wider">SEDAN</div>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">ยอดนิยม</div>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-stack-sm">
+<h3 class="font-headline-md text-headline-md text-primary">BMW 7 Series M-Sport</h3>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 font-label-md">5.0</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg line-clamp-2">ความสปอร์ตที่มาพร้อมกับความหรูหรา มอบประสบการณ์การขับขี่ที่เร้าใจในทุกเส้นทาง</p>
+<div class="flex items-center gap-stack-md mb-stack-lg text-outline">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-label-sm">4 ที่นั่ง</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">luggage</span>
+<span class="text-label-sm">3 กระเป๋า</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-label-sm">Auto</span>
+</div>
+</div>
+<div class="mt-auto pt-stack-lg border-t border-outline-variant/20 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase">เริ่มต้น</span>
+<span class="font-headline-md text-headline-md text-primary">฿14,000<span class="text-label-md font-normal">/วัน</span></span>
+</div>
+<a href="checkout.html" class="bg-primary text-on-primary px-5 py-2.5 rounded-lg text-label-md font-bold hover:opacity-90 transition-all text-center">จองเลย</a>
+</div>
+</div>
+</div>
+<!-- Featured Section (Bento Expansion) -->
+<div class="md:col-span-2 bg-primary rounded-xl p-stack-lg flex flex-col md:flex-row items-center gap-gutter overflow-hidden relative min-h-[300px]">
+<div class="absolute inset-0 opacity-10">
+<div class="w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+</div>
+<div class="relative z-10 flex-1">
+<span class="font-label-md text-label-md text-on-primary/70 bg-white/10 px-3 py-1 rounded-full uppercase tracking-widest inline-block mb-stack-md">Special Offer</span>
+<h2 class="font-display-lg text-display-lg text-white mb-stack-md">สัมผัสประสบการณ์ขับขี่รถพลังงานไฟฟ้า</h2>
+<p class="font-body-lg text-body-lg text-white/80 mb-stack-lg">เช่า Tesla Model S วันนี้ รับส่วนลดพิเศษ 15% สำหรับการจองครั้งแรก</p>
+<button class="bg-white text-primary font-bold px-8 py-4 rounded-full hover:shadow-xl transition-all flex items-center gap-2">
+                            สำรวจรถยนต์ไฟฟ้า <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 relative h-full flex items-center justify-center">
+<div class="w-full h-full rounded-xl bg-white/10 backdrop-blur-xl border border-white/10 p-stack-md flex items-center justify-center">
+<img alt="Tesla Model S" class="w-full h-full object-contain rounded-lg drop-shadow-xl max-h-[160px]" src="tesla_model_s.png">
+</div>
+</div>
+</div>
+<!-- Small Info Card -->
+<div class="bg-tertiary-container rounded-xl p-stack-lg flex flex-col justify-center text-center">
+<span class="material-symbols-outlined text-[48px] text-on-tertiary-container mb-stack-md mx-auto">support_agent</span>
+<h3 class="font-headline-md text-headline-md text-on-tertiary-container mb-unit">Concierge 24/7</h3>
+<p class="font-body-md text-body-md text-on-tertiary-container/70 mb-stack-lg">บริการดูแลและช่วยเหลือตลอด 24 ชั่วโมง ให้คุณอุ่นใจทุกการขับขี่</p>
+<a class="text-on-tertiary-container font-label-md underline underline-offset-4" href="#">ติดต่อฝ่ายบริการ</a>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-section-gap flex items-center justify-center gap-stack-md">
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center bg-primary text-on-primary rounded-full font-bold">1</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors font-bold">2</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors font-bold">3</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-white border-t border-white/10 w-full py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-stack-md">
+<div class="flex items-center gap-2">
+<img alt="THEE CARS Logo" class="h-8 w-auto brightness-0 invert" src="https://lh3.googleusercontent.com/aida/AP1WRLtsqwtY74kMUFK6qdTZ1ElZkve9L-DGlxXfhh_8obA2xaHXsxm49FNaouNTjAF1My5SphGyVJi4O7bAvbcL0uzdeqiJ1z2hqrkzxKyzq6rPvxINIa8oTO6ou6FwOrfg_NZjkHj5FsZPQl32T6wmZ5ugcLF2nY6GkcYbYW6sCts2wlXGzJeM4SBDO1QTvMrlsB9dat0o7p5INsmiAGr8kJWvtlWW0t2xYCoTE42tIWcCtUvATjvDl8xqFhU">
+<span class="font-headline-md text-headline-md font-bold block">THEE CARS</span>
+</div>
+<p class="font-body-md text-body-md text-white/70 leading-relaxed">
+                    นิยามใหม่แห่งความหรูหราในการเดินทาง เราส่งมอบมากกว่าแค่รถเช่า แต่คือประสบการณ์ระดับพรีเมียมที่คุณคู่ควร
+                </p>
+</div>
+<div class="space-y-stack-sm">
+<h4 class="font-label-md text-label-md text-white uppercase tracking-widest mb-stack-md">เมนูหลัก</h4>
+<nav class="flex flex-col gap-unit">
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Fleet</a>
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Corporate</a>
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Locations</a>
+</nav>
+</div>
+<div class="space-y-stack-sm">
+<h4 class="font-label-md text-label-md text-white uppercase tracking-widest mb-stack-md">นโยบาย</h4>
+<nav class="flex flex-col gap-unit">
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-white/70 hover:text-white hover:translate-x-1 transition-all" href="#">Contact Support</a>
+</nav>
+</div>
+<div class="space-y-stack-md">
+<h4 class="font-label-md text-label-md text-white uppercase tracking-widest mb-stack-md">Newsletter</h4>
+<p class="font-label-sm text-label-sm text-white/70">สมัครรับข่าวสารและข้อเสนอพิเศษระดับเอ็กซ์คลูซีฟ</p>
+<div class="flex gap-2">
+<input class="bg-white/10 border border-white/20 rounded px-4 py-2 text-white focus:ring-1 focus:ring-white w-full" placeholder="อีเมลของคุณ" type="email">
+<button class="bg-white text-primary px-4 rounded font-bold hover:opacity-90 transition-colors">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-section-gap pt-stack-lg border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-stack-md">
+<span class="font-label-sm text-label-sm text-white/50">© 2024 THEE CARS. Precision. Prestige. Performance.</span>
+<div class="flex gap-stack-lg text-white/50">
+<a class="hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and subtle UI logic
+        document.querySelectorAll('button, .brand-filter-btn').forEach(btn => {
+            btn.addEventListener('mousedown', () => btn.classList.add('scale-95'));
+            btn.addEventListener('mouseup', () => btn.classList.remove('scale-95'));
+            btn.addEventListener('mouseleave', () => btn.classList.remove('scale-95'));
+        });
+
+        // Sticky nav scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Sidebar vehicle filters
+        const categoryCheckboxes = document.querySelectorAll('.category-checkbox');
+        const priceRange = document.getElementById('price-range');
+        const brandButtons = document.querySelectorAll('.brand-filter-btn');
+        const vehicles = document.querySelectorAll('.vehicle-item');
+        
+        let selectedBrand = null;
+
+        function applyFilters() {
+            const checkedCategories = Array.from(categoryCheckboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.getAttribute('data-category'));
+
+            const maxPrice = parseInt(priceRange.value);
+
+            vehicles.forEach(vehicle => {
+                const brand = vehicle.getAttribute('data-brand');
+                const category = vehicle.getAttribute('data-category');
+                const price = parseInt(vehicle.getAttribute('data-price'));
+
+                const matchCategory = checkedCategories.includes(category);
+                const matchBrand = !selectedBrand || brand === selectedBrand;
+                const matchPrice = price <= maxPrice;
+
+                if (matchCategory && matchBrand && matchPrice) {
+                    vehicle.style.display = 'flex';
+                } else {
+                    vehicle.style.display = 'none';
+                }
+            });
+        }
+
+        categoryCheckboxes.forEach(cb => cb.addEventListener('change', applyFilters));
+        if (priceRange) {
+            priceRange.addEventListener('input', applyFilters);
+            // Update slider text label
+            const maxValSpan = document.querySelector('#price-range + div span:last-child');
+            priceRange.addEventListener('input', () => {
+                if (maxValSpan) {
+                    maxValSpan.textContent = '฿' + parseInt(priceRange.value).toLocaleString() + '+';
+                }
+            });
+        }
+
+        brandButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const brand = btn.getAttribute('data-brand');
+                
+                if (selectedBrand === brand) {
+                    selectedBrand = null;
+                    btn.classList.remove('bg-primary', 'text-white');
+                    btn.classList.add('border-outline-variant');
+                } else {
+                    brandButtons.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-white');
+                        b.classList.add('border-outline-variant');
+                    });
+                    selectedBrand = brand;
+                    btn.classList.add('bg-primary', 'text-white');
+                    btn.classList.remove('border-outline-variant');
+                }
+                applyFilters();
+            });
+        });
+    </script>
+<script src="i18n.js"></script>
+</body></html>

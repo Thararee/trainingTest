@@ -1,0 +1,427 @@
+<!DOCTYPE html><html class="light" lang="th"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>THEE CARS | Experience Pure Prestige</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Be Vietnam Pro for premium feel -->
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-nav {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    /* Luxury fade-in animation */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-luxury {
+      animation: fadeInUp 1s ease-out forwards;
+    }
+    .parallax-bg {
+      background-attachment: fixed;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-primary-fixed-variant": "#343d96",
+                  "on-secondary-container": "#785a1a",
+                  "tertiary": "#191b1d",
+                  "on-tertiary-container": "#969799",
+                  "on-secondary": "#ffffff",
+                  "on-background": "#1c1b1b",
+                  "on-surface": "#1c1b1b",
+                  "surface-container-highest": "#e5e2e1",
+                  "surface-container-low": "#f6f3f2",
+                  "outline-variant": "#c6c5d4",
+                  "outline": "#767683",
+                  "primary-fixed-dim": "#bdc2ff",
+                  "tertiary-fixed": "#e2e2e4",
+                  "surface-container-high": "#ebe7e7",
+                  "surface-tint": "#4c56af",
+                  "surface-container": "#f0edec",
+                  "primary": "#1e1b4b",
+                  "surface-container-lowest": "#ffffff",
+                  "inverse-primary": "#bdc2ff",
+                  "on-secondary-fixed-variant": "#5d4201",
+                  "surface-dim": "#dcd9d9",
+                  "on-secondary-fixed": "#261900",
+                  "error-container": "#ffdad6",
+                  "on-primary-container": "#8690ee",
+                  "tertiary-container": "#2e3032",
+                  "on-primary": "#ffffff",
+                  "on-error": "#ffffff",
+                  "background": "#fcf9f8",
+                  "surface": "#f8f9ff",
+                  "on-tertiary": "#ffffff",
+                  "primary-container": "#1a237e",
+                  "on-tertiary-fixed-variant": "#454749",
+                  "on-tertiary-fixed": "#1a1c1d",
+                  "inverse-on-surface": "#f3f0ef",
+                  "error": "#ba1a1a",
+                  "on-surface-variant": "#454652",
+                  "primary-fixed": "#e0e0ff",
+                  "secondary-fixed-dim": "#e9c176",
+                  "inverse-surface": "#313030"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.5rem",
+                  "lg": "0.5rem",
+                  "xl": "1rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "margin-desktop": "64px",
+                  "stack-lg": "32px",
+                  "margin-mobile": "20px",
+                  "unit": "8px",
+                  "stack-md": "16px",
+                  "section-gap": "80px",
+                  "gutter": "24px",
+                  "container-max": "1280px",
+                  "stack-sm": "8px"
+          },
+          "fontFamily": {
+                  "body-lg": ["Be Vietnam Pro"],
+                  "label-md": ["Be Vietnam Pro"],
+                  "label-sm": ["Be Vietnam Pro"],
+                  "display-lg": ["Be Vietnam Pro"],
+                  "body-md": ["Be Vietnam Pro"],
+                  "headline-md": ["Be Vietnam Pro"],
+                  "headline-lg": ["Be Vietnam Pro"],
+                  "display-lg-mobile": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                  "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                  "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                  "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                  "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                  "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                  "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navigation Shell -->
+<!-- Unified Navigation Bar -->
+<!-- Unified Navigation Bar -->
+<nav class="sticky top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+  <div class="flex justify-between items-center h-20 px-6 md:px-16 max-w-7xl mx-auto">
+    <div class="flex items-center gap-3">
+      <img alt="THEE CARS Logo" class="h-10 w-10 object-contain rounded-lg shadow-sm" src="https://lh3.googleusercontent.com/aida/AP1WRLtsqwtY74kMUFK6qdTZ1ElZkve9L-DGlxXfhh_8obA2xaHXsxm49FNaouNTjAF1My5SphGyVJi4O7bAvbcL0uzdeqiJ1z2hqrkzxKyzq6rPvxINIa8oTO6ou6FwOrfg_NZjkHj5FsZPQl32T6wmZ5ugcLF2nY6GkcYbYW6sCts2wlXGzJeM4SBDO1QTvMrlsB9dat0o7p5INsmiAGr8kJWvtlWW0t2xYCoTE42tIWcCtUvATjvDl8xqFhU">
+      <div class="font-display-lg text-2xl tracking-tighter text-[#000666] font-bold">THEE CARS</div>
+    </div>
+    <!-- Desktop Links -->
+    <div class="hidden lg:flex items-center space-x-6">
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_home" href="index.html">Home</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_catalog" href="catalog.html">Catalog</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_checkout" href="checkout.html">Checkout</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_scheduler" href="confirmation.html">Scheduler (Todo)</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_dashboard" href="dashboard.html">Dashboard</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_profile" href="profile.html">Profile</a>
+      <a class="font-label-md text-xs uppercase tracking-wider text-outline hover:text-[#000666] transition-colors font-bold" data-i18n="nav_support" href="support.html">Support</a>
+    </div>
+    <div class="flex items-center space-x-4">
+      <!-- Language Switcher Toggle Button -->
+      <button id="lang-toggle-btn" class="text-xs font-semibold bg-[#f6f3f2] border border-[#c6c5d4] text-[#000666] px-3 py-1.5 rounded-full hover:bg-[#ebe7e7] active:scale-95 transition-all">🌐 EN</button>
+      <a href="profile.html" class="material-symbols-outlined text-[#000666] cursor-pointer hover:scale-110 transition-transform" style="font-size: 28px;">account_circle</a>
+    </div>
+  </div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-gutter relative z-10 items-center">
+<div class="animate-luxury">
+<span class="inline-block py-1 px-3 mb-stack-md bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md rounded-full uppercase tracking-widest" data-i18n="hero_badge">Prestige Mobility</span>
+<h1 class="font-display-lg text-display-lg text-primary leading-tight mb-stack-md uppercase" data-i18n="hero_title">EXPERIENCE PURE PRESTIGE WITH THEE CARS</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-stack-lg leading-relaxed" data-i18n="hero_desc">สัมผัสประสบการณ์การขับขี่ที่เหนือระดับกับ THEE CARS ยนตรกรรมระดับพรีเมียมที่เราคัดสรรมาเพื่อคุณโดยเฉพาะ ความหรูหราที่มาพร้อมกับความแม่นยำและการบริการที่ไร้ที่ติ</p>
+<div class="flex flex-wrap gap-stack-md">
+<a href="catalog.html" class="bg-primary text-on-primary px-8 py-4 font-label-md text-label-md rounded-lg shadow-lg flex items-center gap-2 group transition-all hover:brightness-110">
+            <span data-i18n="btn_explore">Explore Fleet</span>
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a href="support.html" class="border border-primary text-primary px-8 py-4 font-label-md text-label-md rounded-lg hover:bg-surface-container-low transition-colors text-center flex items-center justify-center" data-i18n="btn_services">
+            Our Services
+          </a>
+</div>
+</div>
+<div class="relative animate-luxury" style="animation-delay: 0.2s">
+<img alt="Premium White Sedan" class="w-full h-auto object-contain drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida/AP1WRLsfsdFH9gKLPoKw76HywT4cAVS7iJn-IefXAiIzzuVzXzopzUZ_ZT2UGRxujegqQr8nhQno5KZih7RNF7cz4l0x7XFIdrCeSJzu2Y9DW0HyJH4c-XMXCU58ztxp-gEXGf0IV9r18ywxu86rz8KXlzfxD-ESjxVSCQa1AjSAOhFlfWUZxWDmLMaqTbaNnC6QgBRun1_2kNzi1opGSfBrbEiIqUSKIMBD25WdTWxq4b0WHRDZBst2EorEk6k">
+<div class="absolute -bottom-10 right-0 bg-white/90 backdrop-blur-md p-stack-lg rounded-xl shadow-xl border border-outline-variant/30 max-w-xs">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-secondary material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="font-label-md text-label-md">Rating 4.9/5.0</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">"การบริการที่รวดเร็วและรถยนต์ที่อยู่ในสภาพสมบูรณ์แบบที่สุดเท่าที่เคยใช้มากับ THEE CARS"</p>
+</div>
+</div>
+</div>
+</section>
+<!-- VIP Benefits (Bento Grid Style) -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm uppercase" data-i18n="benefit_title">EXCLUSIVE CONCIERGE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant" data-i18n="benefit_desc">ยกระดับทุกการเดินทางด้วยบริการระดับพรีเมียมแบบครบวงจรจาก THEE CARS</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="group bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl">
+<div class="w-14 h-14 bg-surface-container-low rounded-lg flex items-center justify-center mb-stack-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="person_pin">person_pin</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm" data-i18n="benefit_card1_title">Chauffeur Service</h3>
+<p class="text-on-surface-variant leading-relaxed" data-i18n="benefit_card1_desc">บริการพนักงานขับรถมืออาชีพที่ผ่านการฝึกอบรมระดับสากล พร้อมดูแลคุณตลอดการเดินทางด้วยความสุภาพและปลอดภัย</p>
+</div>
+<!-- Benefit 2 -->
+<div class="group bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl">
+<div class="w-14 h-14 bg-surface-container-low rounded-lg flex items-center justify-center mb-stack-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm" data-i18n="benefit_card2_title">Door-to-Door Delivery</h3>
+<p class="text-on-surface-variant leading-relaxed" data-i18n="benefit_card2_desc">เราจัดส่งและรับรถคืนถึงหน้าบ้านหรือสำนักงานของคุณในเวลาที่กำหนด เพื่อความสะดวกสบายสูงสุดโดยที่คุณไม่ต้องเดินทาง</p>
+</div>
+<!-- Benefit 3 -->
+<div class="group bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl">
+<div class="w-14 h-14 bg-surface-container-low rounded-lg flex items-center justify-center mb-stack-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="concierge">concierge</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm" data-i18n="benefit_card3_title">24/7 Concierge</h3>
+<p class="text-on-surface-variant leading-relaxed" data-i18n="benefit_card3_desc">ทีมงานบริการลูกค้าส่วนตัวพร้อมให้ความช่วยเหลือคุณตลอด 24 ชั่วโมง ไม่ว่าจะเป็นการปรับเปลี่ยนแผนหรือความช่วยเหลือฉุกเฉิน</p>
+</div>
+</div>
+</section>
+<!-- Featured Fleet Grid -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-stack-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase">THEE CARS FEATURED FLEET</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">สัมผัสคอลเลกชันรถยนต์ระดับไฮเอนด์ที่พร้อมตอบโจทย์ทุกไลฟ์สไตล์</p>
+</div>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 border-b border-primary pb-1" href="#">ดูรถทั้งหมด <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Car Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col border border-outline-variant/20">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Luxury Silver SUV" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLvrtQvsrm5UM9sZGJruvvniFcjDuW3MgiUuNgGt-LGFFtR3erADjYRqcPvtpm3PBd_ACeLs06kFuIYU94iJk3r5qG0r7QKaL4_HcFq4kia1dMMwl2XuH5N7uNc1-N-ZHMA1QNRaRteOi9z1oEVsOYkUBBGEDCv6MSbGbyr1pBCbrbnVgvdhF52_q6Y4qhoTKjEmonbI0Si_jExaaXyFYrqh0SP4lJ_YNnnAE6EEXVfAUAWRh0Ra2KDoIUc">
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-primary font-label-sm text-label-sm shadow-sm">Premium SUV</span>
+</div>
+</div>
+<div class="p-stack-lg flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Prestige Voyager SUV</h3>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">เริ่มต้นที่</p>
+<p class="font-headline-md text-headline-md text-primary">฿8,500<span class="text-label-sm font-label-sm text-on-surface-variant">/วัน</span></p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 mb-stack-lg">
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+<span class="text-xs font-label-sm">7 Seats</span>
+</div>
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="settings">settings</span>
+<span class="text-xs font-label-sm">Auto</span>
+</div>
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="oil_barrel">oil_barrel</span>
+<span class="text-xs font-label-sm">Gasoline</span>
+</div>
+</div>
+<a href="checkout.html" class="mt-auto w-full py-4 bg-primary text-on-primary rounded-lg font-label-md text-label-md transition-all hover:brightness-110 text-center flex justify-center items-center">จองตอนนี้</a>
+</div>
+</div>
+<!-- Car Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col border border-outline-variant/20">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Executive Black Sedan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtgZuJmbQu5ax9_zM65LNKT65Now47FPgNsxdXDZVwxsZL0X9urghN4u9Zed7J0uh-M_uNRL-W5YSHM8D76GE9MzGPAY9VHBumvP9m8IyFHt9-mlw-WXuam6Sg5SSivDRINfGiXDNJqzRVqkVP-LkdeV7DsV9IB3hUX-82JzQMtMkN6keVdRSVpafshIMVyPZh0UntaXwwOHLpWwzY0dTUkK2r4Bt-zwnxchiYRVncMe-sAZRIAHYN1_WI">
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-primary font-label-sm text-label-sm shadow-sm">Executive Sedan</span>
+</div>
+</div>
+<div class="p-stack-lg flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Executive Black Series</h3>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">เริ่มต้นที่</p>
+<p class="font-headline-md text-headline-md text-primary">฿12,000<span class="text-label-sm font-label-sm text-on-surface-variant">/วัน</span></p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 mb-stack-lg">
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+<span class="text-xs font-label-sm">4 Seats</span>
+</div>
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="bolt">bolt</span>
+<span class="text-xs font-label-sm">Hybrid</span>
+</div>
+<div class="flex flex-col items-center p-2 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="safety_check">safety_check</span>
+<span class="text-xs font-label-sm">Full Safety</span>
+</div>
+</div>
+<a href="checkout.html" class="mt-auto w-full py-4 bg-primary text-on-primary rounded-lg font-label-md text-label-md transition-all hover:brightness-110 text-center flex justify-center items-center">จองตอนนี้</a>
+</div>
+</div>
+<!-- Placeholder Card -->
+<div class="hidden lg:flex flex-col justify-center items-center bg-primary text-on-primary p-stack-lg rounded-xl border border-primary/20 relative overflow-hidden">
+<div class="relative z-10 text-center">
+<h4 class="font-headline-md text-headline-md mb-stack-sm">ไม่ได้หาสิ่งที่ต้องการ?</h4>
+<p class="mb-stack-lg opacity-80">เรามีบริการจัดหารถยนต์ตามสเปคพิเศษที่คุณต้องการสำหรับงานสำคัญหรืองานอีเวนต์ระดับ VIP กับ THEE CARS</p>
+<button class="bg-surface-container-lowest text-primary px-6 py-3 rounded-full font-label-md text-label-md flex items-center gap-2 mx-auto hover:brightness-110 transition-all shadow-lg">
+<span class="material-symbols-outlined" data-icon="phone_in_talk">phone_in_talk</span>
+              ปรึกษาผู้เชี่ยวชาญ
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Reviews -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col items-center mb-stack-lg text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase">CLIENT VOICES</h2>
+<div class="w-20 h-1 bg-primary-container mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-xl shadow-sm border border-outline-variant/20 relative">
+<span class="absolute top-4 right-4 text-primary opacity-10 text-6xl font-serif">“</span>
+<div class="flex gap-1 mb-stack-sm">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="font-body-lg text-body-lg italic text-on-surface mb-stack-md leading-relaxed">"พึงพอใจมากกับการบริการระดับ VIP ของ THEE CARS รถสะอาดและใหม่มาก พนักงานขับรถสุภาพและมีความเป็นมืออาชีพสูง คุ้มค่ากับราคาที่จ่ายไปสำหรับงานเลี้ยงบริษัทครั้งสำคัญ"</p>
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold">KT</div>
+<div>
+<p class="font-label-md text-label-md text-primary">คุณกิตติศักดิ์ ธนโชติ</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Executive Director</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-xl shadow-sm border border-outline-variant/20 relative">
+<span class="absolute top-4 right-4 text-primary opacity-10 text-6xl font-serif">“</span>
+<div class="flex gap-1 mb-stack-sm">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="font-body-lg text-body-lg italic text-on-surface mb-stack-md leading-relaxed">"ประทับใจระบบการจองที่ง่ายและรวดเร็วของ THEE CARS รถมาส่งถึงบ้านตรงเวลาเป๊ะ สภาพภายในรถเหมือนเพิ่งออกจากโชว์รูม แนะนำเลยสำหรับใครที่หาเช่ารถหรูในกรุงเทพฯ"</p>
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold">PT</div>
+<div>
+<p class="font-label-md text-label-md text-primary">คุณพิมลวรรณ ทรัพย์เจริญ</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Business Owner</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-low border-t border-outline-variant py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-stack-md">
+<img alt="Logo" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtsqwtY74kMUFK6qdTZ1ElZkve9L-DGlxXfhh_8obA2xaHXsxm49FNaouNTjAF1My5SphGyVJi4O7bAvbcL0uzdeqiJ1z2hqrkzxKyzq6rPvxINIa8oTO6ou6FwOrfg_NZjkHj5FsZPQl32T6wmZ5ugcLF2nY6GkcYbYW6sCts2wlXGzJeM4SBDO1QTvMrlsB9dat0o7p5INsmiAGr8kJWvtlWW0t2xYCoTE42tIWcCtUvATjvDl8xqFhU">
+<div class="font-headline-md text-headline-md text-primary">THEE CARS</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">นิยามใหม่ของการเดินทางระดับลักชูรี มอบความมั่นใจและสุนทรียภาพในทุกกิโลเมตร โดย THEE CARS</p>
+<div class="flex gap-stack-sm">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="public">public</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-stack-md uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-stack-sm font-label-sm text-label-sm text-on-surface-variant">
+<li class="hover:text-primary cursor-pointer transition-colors" onclick="window.location.href='catalog.html'">Fleet Selection</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Chauffeur Service</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Corporate Accounts</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Member Rewards</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-stack-md uppercase tracking-wider">Support</h4>
+<ul class="space-y-stack-sm font-label-sm text-label-sm text-on-surface-variant">
+<li class="hover:text-primary cursor-pointer transition-colors" onclick="window.location.href='support.html'">Contact Us</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Privacy Policy</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Terms of Service</li>
+<li class="hover:text-primary cursor-pointer transition-colors" onclick="window.location.href='support.html'">FAQs</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-stack-md uppercase tracking-wider">Newsletter</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-stack-sm">รับข้อมูลอัปเดตรถรุ่นใหม่และสิทธิพิเศษจาก THEE CARS ก่อนใคร</p>
+<div class="flex">
+<input class="bg-surface-container border border-outline-variant rounded-l-lg font-label-sm text-label-sm p-3 w-full focus:ring-1 focus:ring-primary focus:border-primary outline-none" placeholder="Email Address" type="email">
+<button class="bg-primary text-on-primary px-4 rounded-r-lg hover:brightness-110 transition-all">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-stack-lg border-t border-outline-variant pt-8 text-center max-w-container-max mx-auto px-margin-desktop">
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80">© 2024 THEE CARS. All rights reserved. Precision in Motion.</p>
+</div>
+</footer>
+<script>
+    // Micro-interaction for scroll effects
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('nav');
+      if (window.scrollY > 50) {
+        nav.classList.add('shadow-md');
+        nav.classList.remove('bg-surface/80');
+        nav.classList.add('bg-surface/95');
+      } else {
+        nav.classList.remove('shadow-md');
+        nav.classList.add('bg-surface/80');
+        nav.classList.remove('bg-surface/95');
+      }
+    });
+
+    // Reveal animation on scroll
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-luxury');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('section > div').forEach(section => {
+      section.classList.add('opacity-0');
+      observer.observe(section);
+    });
+  </script>
+<script src="i18n.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+# Agent configuration (local only)
+.agent/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace

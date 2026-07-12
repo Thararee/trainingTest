@@ -1,0 +1,56 @@
+/* supplementary luxury task scheduler custom styles */
+
+.custom-checkbox {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #767683;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    background-color: transparent;
+}
+
+.custom-checkbox.checked {
+    background-color: #126b3e;
+    border-color: #126b3e !important;
+}
+
+.custom-checkbox span {
+    color: white;
+    font-size: 18px;
+    display: none;
+}
+
+.custom-checkbox.checked span {
+    display: block;
+}
+
+/* Premium Toast Notification Overlay */
+.toast-notify {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.4s ease;
+}
+
+/* Micro-interaction scaling transition */
+button, .tab-btn {
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Slide animation for dynamic task additions */
+#task-list > div {
+    animation: taskFadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes taskFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
