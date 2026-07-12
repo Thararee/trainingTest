@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="th" class="light"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-fixed": "#000767",
+                        "inverse-surface": "#313030",
+                        "on-primary-fixed-variant": "#343d96",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#8690ee",
+                        "tertiary": "#191b1d",
+                        "outline-variant": "#c6c5d4",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#454749",
+                        "on-background": "#1c1b1b",
+                        "background": "#fcf9f8",
+                        "secondary-fixed": "#ffdea5",
+                        "surface-bright": "#fcf9f8",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dcd9d9",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f3f0ef",
+                        "tertiary-fixed": "#e2e2e4",
+                        "outline": "#767683",
+                        "surface-container-highest": "#e5e2e1",
+                        "primary": "#000666",
+                        "surface-tint": "#4c56af",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "on-tertiary-fixed": "#1a1c1d",
+                        "surface-container": "#f0edec",
+                        "on-tertiary-container": "#969799",
+                        "tertiary-fixed-dim": "#c6c6c8",
+                        "surface-container-high": "#ebe7e7",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-container": "#fed488",
+                        "secondary": "#775a19",
+                        "tertiary-container": "#2e3032",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-fixed": "#261900",
+                        "on-secondary-container": "#785a1a",
+                        "inverse-primary": "#bdc2ff",
+                        "primary-container": "#1a237e",
+                        "surface": "#fcf9f8",
+                        "secondary-fixed-dim": "#e9c176",
+                        "primary-fixed": "#e0e0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "20px",
+                        "section-gap": "80px",
+                        "stack-md": "16px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "stack-lg": "32px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-md": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-background text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 glass-nav bg-surface/70 border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex justify-between items-center px-6 md:px-16 h-full max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">ELITE CARS</div>
+<div class="hidden md:flex gap-8 items-center">
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Sedans</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">SUVs</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Exotic</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Electric</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Concierge</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-low rounded-full transition-all" data-icon="account_circle" style="font-variation-settings: 'FILL' 1;"></button>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-low rounded-full transition-all" data-icon="logout"></button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<header class="mb-stack-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-2">User Profile</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">ยินดีต้อนรับกลับมา คุณศรันย์ — จัดการข้อมูลของคุณและตรวจสอบการจองที่ผ่านมา</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Personal Info & Payments -->
+<div class="lg:col-span-4 space-y-gutter">
+<!-- Personal Info Card -->
+<section class="bg-surface-container-lowest p-stack-lg rounded-xl luxury-shadow border border-outline-variant/20">
+<div class="flex items-center justify-between mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Personal Information</h2>
+<button class="text-primary hover:underline font-label-md text-label-md">Edit</button>
+</div>
+<div class="space-y-stack-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">ชื่อ-นามสกุล</label>
+<p class="font-body-md text-body-md">คุณศรันย์ อัศวเมฆินทร์</p>
+</div>
+<div class="">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">อีเมล</label>
+<p class="font-body-md text-body-md">saran.a@executive.co.th</p>
+</div>
+<div class="">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">เบอร์โทรศัพท์</label>
+<p class="font-body-md text-body-md">+66 81 234 5678</p>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">เลขที่ใบอนุญาตขับขี่</label>
+<p class="font-body-md text-body-md">DL-XXXXX890 (ตลอดชีพ)</p>
+</div>
+</div>
+</section>
+<!-- Saved Payment Methods -->
+<section class="bg-surface-container-lowest p-stack-lg rounded-xl luxury-shadow border border-outline-variant/20">
+<div class="flex items-center justify-between mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Payment Methods</h2>
+<button class="text-primary flex items-center gap-1 font-label-md text-label-md"><span class="material-symbols-outlined text-[18px]" data-icon="add"></span>Add Card</button>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex items-center justify-between p-4 border border-outline-variant/30 rounded-lg hover:border-primary transition-soft cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-8 bg-primary rounded flex items-center justify-center">
+<span class="text-white text-[10px] font-bold">VISA</span>
+</div>
+<div class="">
+<p class="font-label-md text-label-md">•••• •••• •••• 4421</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Expires 12/26</p>
+</div>
+</div>
+<span class="text-primary font-label-sm text-label-sm bg-primary-fixed px-2 py-0.5 rounded-full">หลัก</span>
+</div>
+<div class="flex items-center justify-between p-4 border border-outline-variant/10 rounded-lg hover:border-primary transition-soft cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-8 bg-on-surface rounded flex items-center justify-center">
+<span class="text-white text-[10px] font-bold">MC</span>
+</div>
+<div>
+<p class="font-label-md text-label-md">•••• •••• •••• 9088</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Expires 08/25</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline group-hover:text-error transition-colors" data-icon="delete"><span class="material-symbols-outlined text-[18px]" data-icon="add"></span>Add Card</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Booking History -->
+<div class="lg:col-span-8">
+<section class="bg-surface-container-lowest rounded-xl luxury-shadow border border-outline-variant/20 overflow-hidden">
+<div class="p-stack-lg border-b border-outline-variant/20 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<h2 class="font-headline-md text-headline-md text-primary">Booking History</h2>
+<div class="flex gap-2 overflow-x-auto pb-2 md:pb-0">
+<button class="px-4 py-1.5 rounded-full font-label-md text-label-md bg-primary text-white">All</button>
+<button class="px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:bg-outline-variant transition-colors">Active</button>
+<button class="px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:bg-outline-variant transition-colors">Completed</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/10">
+<th class="px-6 py-4 font-label-md text-label-md text-on-surface-variant">รายการรถ</th>
+<th class="px-6 py-4 font-label-md text-label-md text-on-surface-variant">ระยะเวลา</th>
+<th class="px-6 py-4 font-label-md text-label-md text-on-surface-variant">ราคาสุทธิ</th>
+<th class="px-6 py-4 font-label-md text-label-md text-on-surface-variant">สถานะ</th>
+<th class="px-6 py-4 font-label-md text-label-md text-on-surface-variant"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Booking Item 1 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-10 bg-surface-container-high rounded-md overflow-hidden relative">
+<img class="object-cover w-full h-full" data-alt="A professional, clean studio shot of a black Mercedes-Benz S-Class sedan on a white background, highlighting its sleek profile and luxury details for a premium automotive rental app. Minimalist and high-end aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD27c3J_IGGe11Dn9QR1q8BKRoRMjm1c0GDtXJTCEjAxxKRgzy4ddPh_ODkybJi1UUFmref0Ivfu0pXA5J7AnUB4kpP00pOD5zn31VFsRcZhD15W8-3OBLyqtxwVWx5hWKkc24MQWxCzZRtAOB3N0E8nAEnJuqc0rXWnGA0i_sFi-yOaMWDWZCbeB2nmMXuS6HjBXXNZlQsGt-Vyywynmm959nSZIqEtUbttMvlbW-JrlDY3b4bjCmB">
+</div>
+<div class="">
+<p class="font-label-md text-label-md">Mercedes-Benz S-Class</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">พรีเมียม เซดาน</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<p class="font-body-md text-body-md">15 - 18 มิ.ย. 2567</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">3 วัน</p>
+</td>
+<td class="px-6 py-6 font-label-md text-label-md">฿45,000</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                            Active
+                                        </span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="material-symbols-outlined text-outline hover:text-primary" data-icon="more_vert">Edit</button>
+</td>
+</tr>
+<!-- Booking Item 2 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-10 bg-surface-container-high rounded-md overflow-hidden relative">
+<img class="object-cover w-full h-full" data-alt="A high-quality studio photograph of a white Range Rover Autobiography SUV, positioned at a 3/4 angle against a pristine light grey background. The lighting is soft and professional, emphasizing the vehicle's prestige and clean lines for an executive car service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPNNn0y6lgUcpLzKcmfIh1x207Y-cocvbykWGN6bxtN_unZwFbWVkQmDiZXrZg3IH5bXy1F6HB7YeoDbCb_aSF3YZ6cr2SxB57gKFQWBvljS49sJ0l65z36N52Xh9DaCsmw4vuOtyePUlkvyvi4Hq82VZFjF_cRxb0cSwaOhNbm6nIf2fjpNNl6fHb_oN1CZobq_H6FLlB-aeqcXbqklWaw4yJOHWLvkx-sxU5hd1Jc92hxZfJcEjz">
+</div>
+<div class="">
+<p class="font-label-md text-label-md">Range Rover Autobiography</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">เอสยูวีหรู</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<p class="font-body-md text-body-md">1 - 3 มิ.ย. 2567</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">2 วัน</p>
+</td>
+<td class="px-6 py-6 font-label-md text-label-md">฿32,000</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-gray-100 text-gray-800">
+                                            Completed
+                                        </span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="material-symbols-outlined text-outline hover:text-primary" data-icon="more_vert">Edit</button>
+</td>
+</tr>
+<!-- Booking Item 3 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-10 bg-surface-container-high rounded-md overflow-hidden relative">
+<img class="object-cover w-full h-full" data-alt="A cinematic studio image of a midnight blue Porsche Taycan Electric sportscar, featuring dramatic soft-box lighting that reflects off the metallic finish. The background is a clean, neutral white to ensure the high-performance vehicle is the focal point of this premium UI." src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg">
+</div>
+<div>
+<p class="font-label-md text-label-md">Porsche Taycan</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">สปอร์ตไฟฟ้า</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<p class="font-body-md text-body-md">10 - 12 ก.ค. 2567</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">2 วัน</p>
+</td>
+<td class="px-6 py-6 font-label-md text-label-md">฿58,000</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-100 text-blue-800">
+                                            Upcoming
+                                        </span>
+</td>
+<td class="px-6 py-6 text-right">
+<button class="material-symbols-outlined text-outline hover:text-primary" data-icon="more_vert">Edit</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 border-t border-outline-variant/20 flex justify-center">
+<button class="font-label-md text-label-md text-primary flex items-center gap-2 hover:translate-x-1 transition-transform">View All History<span class="material-symbols-outlined" data-icon="arrow_forward"></span></button>
+</div>
+</section>
+<!-- Security Settings -->
+<div class="mt-gutter grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="p-6 bg-surface-container-lowest border border-outline-variant/20 rounded-xl luxury-shadow flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="lock_reset"></span>
+</div>
+<div class="">
+<p class="font-label-md text-label-md">Change Password</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">แก้ไขความปลอดภัยบัญชี</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant/20 rounded-xl luxury-shadow flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="verified_user"></span>
+</div>
+<div>
+<p class="font-label-md text-label-md">Two-Factor Authentication</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">เพิ่มระดับการปกป้อง</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary py-stack-lg border-t border-outline/10">
+<div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-on-tertiary mb-stack-md">ELITE CARS</div>
+<p class="font-label-sm text-label-sm text-on-tertiary-container opacity-60">© 2024 Elite Car Rental. Precision. Prestige. Performance.</p>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-tertiary mb-stack-md uppercase tracking-wider">บริการของเรา</h3>
+<ul class="space-y-2">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Fleet</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Corporate</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Locations</a></li>
+</ul>
+</div>
+<div class="">
+<h3 class="font-label-md text-label-md text-on-tertiary mb-stack-md uppercase tracking-wider">ข้อมูลทั่วไป</h3>
+<ul class="space-y-2">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Terms of Service</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary-container hover:text-on-tertiary transition-colors flex items-center hover:translate-x-1 transition-transform" href="#">Contact Support</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-tertiary mb-stack-md uppercase tracking-wider">ติดต่อเรา</h3>
+<div class="flex gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline/30 hover:border-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="share"></span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline/30 hover:border-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="mail"></span>
+</button>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and effects
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.98)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = '';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = '';
+            });
+        });
+
+        // Sticky nav scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+
+</body></html>

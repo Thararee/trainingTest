@@ -1,0 +1,403 @@
+<!DOCTYPE html><html class="light" lang="th"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>THEE CARS - Dashboard</title>
+<!-- Google Fonts: Be Vietnam Pro for English/Numbers & Prompt for Thai -->
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        :root {
+            --font-main: 'Be Vietnam Pro', 'Prompt', sans-serif;
+        }
+        body {
+            font-family: var(--font-main);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-secondary-container": "#785a1a",
+                        "tertiary": "#191b1d",
+                        "on-tertiary-container": "#969799",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-container-low": "#f6f3f2",
+                        "outline-variant": "#c6c5d4",
+                        "outline": "#767683",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "tertiary-fixed": "#e2e2e4",
+                        "surface-container-high": "#ebe7e7",
+                        "surface-tint": "#4c56af",
+                        "surface-container": "#f0edec",
+                        "primary": "#000666",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-fixed": "#261900",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#8690ee",
+                        "tertiary-fixed-dim": "#c6c6c8",
+                        "secondary-container": "#fed488",
+                        "on-primary-fixed": "#000767",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-fixed": "#ffdea5",
+                        "secondary": "#775a19",
+                        "surface-bright": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#2e3032",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "background": "#fcf9f8",
+                        "surface": "#fcf9f8",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "on-tertiary-fixed-variant": "#454749",
+                        "on-tertiary-fixed": "#1a1c1d",
+                        "inverse-on-surface": "#f3f0ef",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#454652",
+                        "primary-fixed": "#e0e0ff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "inverse-surface": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "stack-md": "16px",
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "display-lg": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<header class="bg-primary-container shadow-lg sticky top-0 z-50 h-20 border-b border-white/10">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop h-full max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-md">
+<div class="h-12 w-12 flex items-center justify-center bg-white/5 rounded-full">
+<img alt="THEE CARS Logo" class="h-10 w-10 object-contain rounded-full" src="https://lh3.googleusercontent.com/aida/AP1WRLtsqwtY74kMUFK6qdTZ1ElZkve9L-DGlxXfhh_8obA2xaHXsxm49FNaouNTjAF1My5SphGyVJi4O7bAvbcL0uzdeqiJ1z2hqrkzxKyzq6rPvxINIa8oTO6ou6FwOrfg_NZjkHj5FsZPQl32T6wmZ5ugcLF2nY6GkcYbYW6sCts2wlXGzJeM4SBDO1QTvMrlsB9dat0o7p5INsmiAGr8kJWvtlWW0t2xYCoTE42tIWcCtUvATjvDl8xqFhU">
+</div>
+<div>
+<h1 class="text-headline-md font-bold text-white whitespace-nowrap tracking-tight">THEE CARS</h1>
+<p class="text-[10px] text-on-primary-container uppercase tracking-widest -mt-1">Premium Mobility Service</p>
+</div>
+</div>
+<div class="flex items-center gap-stack-lg">
+<div class="hidden md:flex flex-col items-end">
+<span class="text-label-md text-white">สมชาย มั่นคง - Premium Member</span>
+<span class="text-label-sm text-on-primary-container">Account ID: EER-58021</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-white/20">
+<img class="w-full h-full object-cover" data-alt="Profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS6jaLi38AeTbehc4oVSocQj9SwZah-C9wkB-nBWv2eZ4TqAaeyE2PlqB6iSuv88PEeMHxb3zxDJcL8OdbmL1Z8G8MtDfyvFRxemUgdsaYJ1Bpnz_dC9_bkblmWi-TVHNakSKrP7UnzKd5mHB9WKElt2AV5Um7-EM525uGtv0yT6vHoAnoUDAYY2bwVHPZBMd55UmVr8wKrBk6tiJQxt6Svk7RnGfwA202nPjf9HbTyYQ_EEHOLOsq">
+</div>
+<button class="material-symbols-outlined text-on-primary-container cursor-pointer active:scale-95 transition-transform hover:text-white">logout</button>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg space-y-stack-lg">
+<!-- Dashboard Summary Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Summary Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-stack-md shadow-sm border border-outline-variant flex items-center justify-between hover:shadow-md transition-shadow">
+<div>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">รถที่พร้อมให้บริการ</p>
+<p class="text-display-lg-mobile md:text-headline-lg font-bold text-primary mt-1">24 <span class="text-body-sm font-normal text-on-surface-variant">คัน</span></p>
+</div>
+<div class="bg-primary/5 p-stack-sm rounded-lg">
+<span class="material-symbols-outlined text-primary text-[32px]">directions_car</span>
+</div>
+</div>
+<!-- Summary Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-stack-md shadow-sm border border-outline-variant flex items-center justify-between hover:shadow-md transition-shadow">
+<div>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">รายการจองปัจจุบัน</p>
+<p class="text-display-lg-mobile md:text-headline-lg font-bold text-primary mt-1">18 <span class="text-body-sm font-normal text-on-surface-variant">รายการ</span></p>
+</div>
+<div class="bg-primary/5 p-stack-sm rounded-lg">
+<span class="material-symbols-outlined text-primary text-[32px]">event_available</span>
+</div>
+</div>
+<!-- Summary Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-stack-md shadow-sm border border-outline-variant flex items-center justify-between hover:shadow-md transition-shadow">
+<div>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">รอการยืนยัน</p>
+<p class="text-display-lg-mobile md:text-headline-lg font-bold text-secondary mt-1">2 <span class="text-body-sm font-normal text-on-surface-variant">รายการ</span></p>
+</div>
+<div class="bg-secondary/10 p-stack-sm rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[32px]">pending_actions</span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Booking Form -->
+<section class="lg:col-span-5">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant overflow-hidden h-full">
+<div class="p-stack-md bg-primary-container border-b border-outline-variant">
+<h2 class="text-headline-md font-bold text-white">จองรถยนต์พรีเมียม</h2>
+<p class="text-[10px] text-on-primary-container mt-1 uppercase tracking-widest">Reserve Your Premium Experience</p>
+</div>
+<form class="p-stack-md space-y-stack-md">
+<div>
+<label class="block text-label-md text-on-surface mb-2">เลือกประเภทยานยนต์</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+<option>Sedan (Mercedes-Benz E-Class, BMW 5 Series)</option>
+<option>SUV (Audi Q7, Volvo XC90)</option>
+<option>Sport (Porsche 911, Jaguar F-Type)</option>
+<option>Executive (Mercedes-Benz S-Class, BMW 7 Series)</option>
+</select>
+</div>
+<div>
+<label class="block text-label-md text-on-surface mb-2">รายละเอียดความต้องการเพิ่มเติม</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="เช่น บริการพนักงานขับรถ, เครื่องดื่ม" type="text">
+</div>
+<div>
+<label class="block text-label-md text-on-surface mb-2">สถานที่รับรถ / จุดหมายปลายทาง</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">location_on</span>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 pl-10 text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="ระบุโรงแรม หรือ ท่าอากาศยาน" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-sm">
+<div>
+<label class="block text-label-md text-on-surface mb-2">วันและเวลาที่รับรถ</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 text-body-sm md:text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="datetime-local">
+</div>
+<div>
+<label class="block text-label-md text-on-surface mb-2">วันและเวลาที่ส่งคืน</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 text-body-sm md:text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="datetime-local">
+</div>
+</div>
+<div>
+<label class="block text-label-md text-on-surface mb-2">จำนวนผู้โดยสาร</label>
+<div class="flex items-center gap-stack-sm">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" min="1" type="number" value="1">
+<span class="text-body-md text-on-surface-variant">ท่าน</span>
+</div>
+</div>
+<button class="w-full h-12 bg-primary text-white font-bold rounded-xl shadow-lg hover:bg-primary/90 active:scale-[0.98] transition-all flex items-center justify-center gap-stack-sm mt-stack-lg uppercase tracking-widest" type="button">
+<span class="material-symbols-outlined">auto_awesome</span>
+                            ยืนยันการเช่ารถ
+                        </button>
+</form>
+</div>
+</section>
+<!-- Right Column: Status Table -->
+<section class="lg:col-span-7">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant overflow-hidden h-full flex flex-col">
+<div class="p-stack-md bg-surface-container border-b border-outline-variant flex justify-between items-center">
+<div>
+<h2 class="text-headline-md font-bold text-primary">ประวัติการเช่าและสถานะ</h2>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">Real-time Booking Monitoring</p>
+</div>
+<button class="text-label-sm font-bold text-primary hover:underline transition-all">ดูประวัติทั้งหมด</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low border-b border-outline-variant">
+<tr>
+<th class="px-stack-md py-3 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">แบรนด์ / รุ่น</th>
+<th class="px-stack-md py-3 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">ช่วงเวลา</th>
+<th class="px-stack-md py-3 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">สมาชิก</th>
+<th class="px-stack-md py-3 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">สถานะ</th>
+<th class="px-stack-md py-3 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest text-center">ตัวเลือก</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-stack-md py-stack-md">
+<div class="text-body-md font-bold text-on-surface">Porsche 911</div>
+<div class="text-[11px] text-on-surface-variant uppercase tracking-tighter">Sport Performance</div>
+</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">20 ต.ค. 69</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">สุริยา ใจดี</td>
+<td class="px-stack-md py-stack-md">
+<span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-[10px] font-bold uppercase flex items-center gap-1 w-fit border border-green-200">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span> Confirmed
+                                        </span>
+</td>
+<td class="px-stack-md py-stack-md">
+<div class="flex justify-center gap-2">
+<button class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors" title="รายละเอียด">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-stack-md py-stack-md">
+<div class="flex items-center gap-stack-sm">
+<div class="w-16 h-10 rounded bg-surface-container overflow-hidden flex-shrink-0 border border-outline-variant">
+<img alt="Audi Q7" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXQOu9uHupV1wJXuG-cbXBBarhiafKErmwvu5g5hlZdZjFm81aesNN_GY3dT_QZYX2MJQxI5BjfjBibGg3TXSzLJZCbWSPpcodKJXwoPowEpVzsjVDAMvKZOnKohJa1ozWoiUS24J_MKVNgQWiLdQp5IQf0IPf1oTtZBt4pGeFL0NXM4gMgdq1ECzq2z6zjlPkCHgv5EacxWZC3L1igfxVdvWOrogO8C8Xf38K1dpbfVLuV6J00zNc">
+</div>
+<div>
+<div class="text-body-md font-bold text-on-surface">Audi Q7</div>
+<div class="text-[11px] text-on-surface-variant uppercase tracking-tighter">Premium SUV</div>
+</div>
+</div>
+</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">21 ต.ค. 69</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">วิภาดา รักงาน</td>
+<td class="px-stack-md py-stack-md">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[10px] font-bold uppercase flex items-center gap-1 w-fit border border-secondary/20">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Pending
+                                        </span>
+</td>
+<td class="px-stack-md py-stack-md">
+<div class="flex justify-center gap-2">
+<button class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors" title="รายละเอียด">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+<button class="p-2 text-error hover:bg-error/10 rounded-lg transition-colors" title="ยกเลิก">
+<span class="material-symbols-outlined text-[20px]">cancel</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-stack-md py-stack-md">
+<div class="flex items-center gap-stack-sm">
+<div class="w-16 h-10 rounded bg-surface-container overflow-hidden flex-shrink-0 border border-outline-variant">
+<img alt="BMW 5 Series" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC24kGpsPaxywGr932L79pg0zwya7wM_uec8OG1u7pw7dcW4nWbF0qtz9L6KX32bZujyeMfrfHRHE25oSF75_x8GD32wAoTJY3dgOEI5LimeLIA0xdVZwzhzIhSESo8XX4GabRJWxEvz-3YQMbkxRLeCWG4UVBBwj4uIH-mXe8KsLFTKXqF5UU_Xgoj2AkQ3CzBkCkzLEhk6-9YRKmm5S3QSoL5iev3NmbCRb_Aw9sq4pTZzJodXR37">
+</div>
+<div>
+<div class="text-body-md font-bold text-on-surface">BMW 5 Series</div>
+<div class="text-[11px] text-on-surface-variant uppercase tracking-tighter">Executive Sedan</div>
+</div>
+</div>
+</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">18 ต.ค. 69</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">มานะ สู้ดี</td>
+<td class="px-stack-md py-stack-md">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] font-bold uppercase flex items-center gap-1 w-fit border border-outline-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Cancelled
+                                        </span>
+</td>
+<td class="px-stack-md py-stack-md">
+<div class="flex justify-center gap-2">
+<button class="p-2 text-outline cursor-not-allowed rounded-lg" disabled="">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-stack-md py-stack-md">
+<div class="flex items-center gap-stack-sm">
+<div class="w-16 h-10 rounded bg-surface-container overflow-hidden flex-shrink-0 border border-outline-variant">
+<img alt="Mercedes-Benz S-Class" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtAYyDqgRub3cNs6PkT-LzOeWUaYaCdw4LbIxwqjY4Qxqf4iAnxpIViog2I7jmlAAZEPbDKhYKTySroBumwbtmrB2l9OqFldZFVc6uqAvxPNCn6Fk0w85pqIXmQe5cUWsB-si0OS0TC2vgl162XuWpr0OdNckaaxsx4o55zu4iaGFpzG76f6zfIfyhZy0DX04B9fgeRoH2u4mtaEp8dt57DZyljyoprFN0lMsGD928zuqsdq7d08ez">
+</div>
+<div>
+<div class="text-body-md font-bold text-on-surface">Mercedes S-Class</div>
+<div class="text-[11px] text-on-surface-variant uppercase tracking-tighter">Ultra Luxury</div>
+</div>
+</div>
+</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">22 ต.ค. 69</td>
+<td class="px-stack-md py-stack-md text-body-sm text-on-surface">สมชาย มั่นคง</td>
+<td class="px-stack-md py-stack-md">
+<span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-[10px] font-bold uppercase flex items-center gap-1 w-fit border border-green-200">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span> Confirmed
+                                        </span>
+</td>
+<td class="px-stack-md py-stack-md">
+<div class="flex justify-center gap-2">
+<button class="p-2 text-primary hover:bg-primary/10 rounded-lg transition-colors" title="รายละเอียด">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container text-white py-stack-md mt-section-gap border-t border-white/10">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop gap-stack-sm max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-on-primary-container">verified_user</span>
+<p class="text-label-md font-semibold">THEE CARS Services © 2026</p>
+</div>
+<nav class="flex gap-stack-lg">
+<a class="text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Rental Terms</a>
+<a class="text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Luxury Concierge</a>
+<a class="text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Simple interaction for buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                if(!button.disabled) {
+                    const ripple = document.createElement('span');
+                    ripple.className = 'absolute inset-0 bg-white opacity-20 rounded-xl pointer-events-none transition-opacity duration-300';
+                    button.classList.add('relative');
+                    button.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 300);
+                }
+            });
+        });
+
+        // Form submission prevention for demo
+        document.querySelector('form')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('ข้อมูลการจองรถหรูของคุณถูกส่งเข้าระบบเรียบร้อยแล้ว เจ้าหน้าที่ฝ่ายบริการลูกค้าจะติดต่อท่านกลับโดยเร็วที่สุด');
+        });
+    </script>
+</body></html>
